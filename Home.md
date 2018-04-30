@@ -6,11 +6,6 @@ Este proyecto, realizado para una empresa especifica, busca ser una solución se
 
 Para esto, se analizaron las dudas más comúnes al momento de entrar a la empresa como:
 
-Conectarse a la red.
-Levantar tickets de soporte.
-Entrada y salida de las diferentes oficinas.
-Conexión remota.
-Instalación de software.
-Petición de hardware.
+Conectarse a la red, Levantar tickets de soporte, Entrada y salida de las diferentes oficinas, Conexión remota, Instalación de software, Petición de hardware, entre otras.
 
 El proyecto utiliza el **Microsoft Bot Framework** con **nodejs**.
